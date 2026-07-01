@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ProductInventory/ProductInventory.iml" filepath="$PROJECT_DIR$/ProductInventory/ProductInventory.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/java-intermediate-programming-SafilS.iml" filepath="$PROJECT_DIR$/.idea/java-intermediate-programming-SafilS.iml" />
+    </modules>
+  </component>
+</project>
